@@ -28,476 +28,686 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
-home.html
-<html>
-    <head>
-        <title>home</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <div class="home">
-            <div class="name">
-                <br>
-                <h1>THE TASTE OF TAMILNADU</h1>
-                <div class="side">
-                    <a href="home.html">Home</a> <a href="menu.html">Menu</a> <a href="admin.html">Admin</a> <a href="contact.html">Contact</a>
-                </div>
-                <div class="p1">
-                    <p>....The Soul of TAMILNADU on your plate....</p>
-                </div>
-                <div class="d1">
-                    <p>"Experience authentic SOUTH INDIAN flavors served with the warmth and tradition of Tamil culture"</p>
-                </div>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-            
-                <footer>
-            <p>&copy;RITHANI.P (25017521)</p>
-        </footer>
+res.html
 
-            </div>
-                
-            </div>
-            
-                 
-        </div>
-        
-    </body>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Roast & Toast</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-image: url("bg2.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        header.banner {
+            background-color: #222;
+            color: white;
+            padding: 20px 10px;
+            text-align: center;
+        }
+
+        header.banner h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+
+        header.banner nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        header.banner nav ul li {
+            display: inline;
+        }
+
+        header.banner nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 1.2em;
+            transition: color 0.3s;
+        }
+
+        header.banner nav ul li a:hover {
+            color: #ff6347;
+        }
+
+        section.intro {
+            padding: 40px 20px;
+            text-align: center;
+
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        section.intro h2 {
+            font-size: 2em;
+            color: #222;
+            margin-bottom: 10px;
+        }
+
+        section.intro p {
+            font-size: 1.1em;
+            color: #100f0f;
+            margin: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #222;
+            color: white;
+            position: bottom;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            header.banner nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            section.intro {
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="banner">
+        <h1>Welcome to Roast & Toast </h1>
+        <nav>
+            <ul>
+                <li><a href="res.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="administration.html">Administration</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="intro">
+        <h2>Where every flavor tells a story.</h2>
+        <h1>Hundreds of flavors under one roof.</h1>
+    </section>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <footer>
+
+        <p>© Rithish</p>
+    </footer>
+</body>
+
 </html>
-style.css
-.home {
-    background:url(home\ page.jpeg);
-    height:700px;
-    background-position:center;
-    background-size:cover;
-    text-align:center;
-    color:brown;
-    font-family: 'Times New Roman', Times, serif;
-    font-size:larger;
-}
-
-.side {
-    text-align:end;
-    position:relative;
-    bottom:20px;
-    font-size:larger;
-    color:red;
-    word-spacing:20px;
-    font-family:Georgia, 'Times New Roman', Times, serif;
-    
-}
-
-.p1 {
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color:blueviolet;
-    position:relative;
-    bottom:50px;
-    
-}
-
-.d1{
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    color:rgb(107, 47, 47);
-    font-size:large;
-    position:relative;
-    bottom:30px;
-
-}
-
-
-.image {
-    position:relative;
-    bottom: 30px;
-}
-
-footer {
-    background-color:antiquewhite;
-    font-family:'Times New Roman', Times, serif;
-    color:black;
-    position:relative;
-    top:10px;
-    text-align:center;
-
-}
 
 menu.html
-<html>
-    <head>
-        <title>menu</title>
-        <link rel="stylesheet" href="style1.css">
-    </head>
-    <body>
-        <div class="menu">
-            <div class="name1">
-                <br>
-                <h1>MENU</h1>
-                </div>
-        
-                  <div class="side1">
-                  <a href="home.html">Home</a> <a href="menu.html">Menu</a> <a href="admin.html">Admin</a> <a href="contact.html">Contact</a>
-                  </div>
-                  <div class="menugrid">
-                    <div class="menuitem">
-                        <img src="dosa.jpg" width="300" height="150">
-                        <h1>DOSA</h1>
-                        <p>Rs.100</p>
-                    </div>
-                    <div class="menuitem">
-                        <img src="meals.avif" width="300" height="150">
-                        <h1>Special Meals</h1>
-                        <p>Rs.200</p>
-                    </div>
-                    <div class="menuitem">
-                        <img src="idli.jpeg" width="300" height="150">
-                        <h1>Idly</h1>
-                        <p>Rs.50</p>
-                    </div>
-                    
-                    <div class="menuitem">
-                        <img src="icecreams.jpeg" width="300" height="150">
-                        <h1>Icecreams</h1>
-                        <p>Rs.100</p>
-                    </div>
-                    <div class="menuitem">
-                        <img src="mini tiffin.png" width="300" height="150">
-                        <h1>Mini Tiffin</h1>
-                        <p>Rs.180</p>
-                    </div>
-                    <div class="menuitem">
-                        <img src="Cakes.jpeg" width="300" height="150">
-                        <h1>Desserts</h1>
-                        <p>Rs.150</p>
-                    </div>
-                  </div>
-                  <footer>
-            <p>&copy;RITHANI.P (25017521)</p>
-        </footer>
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header.banner {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header.banner h1 {
+            margin: 0;
+        }
+
+        header.banner nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        header.banner nav ul li {
+            display: inline;
+        }
+
+        header.banner nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 1.2em;
+            transition: color 0.3s;
+        }
+
+        header.banner nav ul li a:hover {
+            color: #ff6347;
+        }
+
+        .menu {
+            padding:5px;
+            text-align: center;
+        }
+
+        .menu h2 {
+            font-size: 2em;
+            color: #222;
+            margin-bottom: 1px;
+        }
+
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 10px;
+            padding: 0;
+        }
+
+        .item {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .item img {
+            max-width: 100%;
+            height: 50%;
+            border-bottom: 1px solid #f4f4f4;
+        }
+
+        .item h3 {
+            font-size: 1.5em;
+            margin: 5px 0;
+        }
+
+        .item p {
+            font-size: 1.2em;
+            color: #555;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 5px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header class="banner">
+        <h1>Menu</h1>
+        <nav>
+            <ul>
+                <li><a href="res.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="administration.html">Administration</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="menu">
+        <h2>Our Delicious Menu</h2>
+        <div class="menu-items">
             
-    </body>
+            <div class="item">
+                <img src="dal rice.jpg" alt="dhall rice">
+                <h3>dhall rice</h3>
+                <p>Rs.250</p>
+            </div>
+            <div class="item">
+                <img src="macaroni.jpg" alt="macroni">
+                <h3>macroni</h3>
+                <p>Rs. 350</p>
+            </div>
+            <div class="item">
+                <img src="fish.webp" alt="fish">
+                <h3>fish</h3>
+                <p>Rs. 500</p>
+            </div>
+
+            <div class="item">
+                <img src="biriyani.webp" alt="briyani">
+                <h3>briyani </h3>
+                <p>Rs. 400</p>
+            </div>
+
+            <div class="item">
+                <img src="keema roll.jpg" alt="keema roll">
+                <h3>keema roll</h3>
+                <p>Rs. 300</p>
+            </div>
+
+            <div class="item">
+                <img src="samosa.webp" alt="samosa">
+                <h3>samosa</h3>
+                <p>Rs. 25</p>
+            </div>
+
+            <div class="item">
+                <img src="fries.jpg" alt="fries">
+                <h3>fries</h3>
+                <p>Rs. 250</p>
+            </div>
+
+            <div class="item">
+                <img src="noodles.webp" alt="noodles">
+                <h3>noodles</h3>
+                <p>Rs. 200</p>
+            </div>
+
+            <div class="item">
+                <img src="dosa.webp" alt="dosa">
+                <h3>dosa</h3>
+                <p>Rs. 120</p>
+            </div>
+            <div class="item">
+                <img src="pori.jpg" alt="poori">
+                <h3>poori</h3>
+                <p>Rs. 130</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Rithish</p>
+    </footer>
+</body>
 </html>
 
-style1.css
-.menu {
-    background-image:url(menu\ page.jpeg) ;
-    background-position: center;
-    background-size:cover;
-    position:relative;
-    height:700px;
-    
+administration.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .banner {
+            background-color: #131413;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .banner h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+
+        nav ul li {
+            margin: 0;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: red;
+        }
+
+        .team {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .team h2 {
+            margin-bottom: 20px;
+            font-size: 2em;
+            color: #4CAF50;
+        }
+
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .member {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            width: 200px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .member img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .member h3, .member h4, .member h5, .member h6 {
+            margin: 10px 0 5px;
+            font-size: 1.2em;
+            color: #333;
+        }
+
+        .member p {
+            margin: 0;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            margin-top: 220px;
+        }
+    </style>
+</head>
+<body>
+    <header class="banner"> 
+        <h1>Our Team</h1>
+        <nav>
+            <ul>
+                <li><a href="res.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="administration.html">Administration</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="team">        <h2>Meet Our Team</h2>
+        <div class="team-members">
+            <div class="member">
+                <img src="Damodharan k.jpg" alt="K. Damodharan">
+                <h3>K. Damodharan</h3>
+                <p>owner</p>
+            </div>
+            <div class="member">
+                <img src="venk.jpg" alt="chef venkatesh bhat">
+                <h3>chef venkatesh bhat</h3>
+                <p>Chef</p>
+            </div>
+            <div class="member">
+                <img src="pugazhal.jpg" alt="Madhampatty Rangaraj">
+                <h3>pugzhal</h3>
+                <p>manager</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Rithish</p>
+    </footer>
+</body>
+</html>
+
+contact.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .banner {
+            background-color: #0f100f;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .banner h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+
+        nav ul li {
+            margin: 0;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: red;
+        }
+
+        .contact {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            margin-bottom: 20px;
+            font-size: 2em;
+            color: #4CAF50;
+        }
+
+        .contact p {
+            font-size: 1.2em;
+            margin: 10px 0;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            margin-top: 24%;
+        }
+    </style>
+</head>
+<body>
+    <header class="banner">
+        <h1>Contact Us</h1>
+        <nav>
+            <ul>
+                <li><a href="res.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="administration.html">Administration</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact">
+        <h2>Get in Touch</h2>
+        <p><strong>Address:</strong>No.86, Block No.5, Manickam Lane, Anna Salai, Guindy, Chennai, Tamil Nadu 600032</p>
+        <p><strong>Phone:</strong>8756784742</p>
+        <p><strong>Email:</strong> rithishrestaurant@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Rithish</p>
+    </footer>
+</body>
+</html>
+
+style.css
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-image: url("C:\Users\admin\Pictures\bg.jpg"); /* Replace with your image file path */
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+    background-repeat: no-repeat; 
 }
 
-.name1 {
-    text-align:center;
-    font-size:larger;
-    font-family:fantasy;
-    letter-spacing:15px ;
-    color:lightcoral;
-    font-size:larger;
+header.banner {
+    background-color: #222;
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
 }
 
-.side1{
-    position:relative;
-    bottom:70px;
-    text-align:end;
-    font-size:large;
-    word-spacing:15px ;
-    font-family:Georgia, 'Times New Roman', Times, serif;
-
+header.banner h1 {
+    margin: 0;
+    font-size: 2.5em;
+    letter-spacing: 2px;
 }
 
-.menugrid {
-    display:grid;
-    grid-template-columns: repeat(auto-fit,minmax(80px,1fr));
-    gap:40px;
-    justify-items: center;
-    padding:15px;
-    width:auto;
-    position:relative;
-    top:40px;
-    
+header.banner nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
 }
 
-.menuitem {
-    background-color:pink;
-    border-radius: 5px;
-    text-align:center;
-    padding:10px;
-    width:100%;
+header.banner nav ul li {
+    display: inline;
 }
 
-.menuitem img {
-    border-radius:5px;
-    width:100%;
-    height:190px;
-    object-fit: cover;
+header.banner nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2em;
+    transition: color 0.3s;
 }
 
-.menuitem h1 {
-    font-size: 1.5em;
-    color:black;
-    margin-top: 15px;
-    font-family:'Times New Roman', Times, serif;
+header.banner nav ul li a:hover {
+    color: #ff6347;
 }
 
-.menuitem p {
-    color:black;
-    margin-bottom: 0px;
-    font-size:larger;
+section.intro {
+    padding: 40px 20px;
+    text-align: center;
+   
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    border-radius: 10px;
 }
 
+section.intro h2 {
+    font-size: 2em;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+section.intro p {
+    font-size: 1.1em;
+    color: #100f0f;
+    margin: 0;
+}
 
 footer {
-    background-color:antiquewhite;
-    font-family:'Times New Roman', Times, serif;
-    color:black;
-    position:relative;
-    top:210px;
-    text-align:center;
-    letter-spacing:3px;
-    font-size:larger;
-}
-
-admin.html
-<html>
-    <head>
-        <title>admin</title>
-        <link rel="stylesheet" href="style2.css">
-    </head>
-    <body>
-        <div class="admin">
-            <div class="name">
-                <br>
-                ADMINS
-            </div>
-                    <div class="side">
-                <a href="home.html">Home</a> <a href="menu.html">Menu</a> <a href="admin.html">Admin</a> <a href="contact.html">Contact</a>
-            </div>
-            <div class="admingrid">
-                <div class="adminlist">
-                    <img src="Founder.jpeg" width="140" height="250">
-                    <h1>RITHANI</h1>
-                    <p class="post">Founder</p>
-                </div>
-                <div class="adminlist">
-                    <img src="CEO .jpeg" width="140" height="250">
-                    <h1>KRISHVITHA</h1>
-                    <p class="post">CEO</p>
-                </div>
-                <div class="adminlist">
-                    <img src="Brand Ambassador.jpeg" width="140" height="250">
-                    <h1>JOTHI PRIYA</h1>
-                    <p class="post">Brand Ambassador</p>
-                </div>
-                <div class="adminlist">
-                    <img src="Chef.jpeg" width="140" height="250">
-                    <h1>KRISHNA VENI</h1>
-                    <p class="post">Chef</p>
-                </div>
-                <div class="adminlist">
-                    <img src="Co-Chef.jpeg" width="140" height="250">
-                    <h1>SARAVANA KUMAR</h1>
-                    <p class="post">Co-Chef</p>
-                </div>
-                <div class="adminlist">
-                    <img src="Managing Director.jpeg" width="140" height="250">
-                    <h1>PERIYASAMY</h1>
-                    <p class="post">Managing Director</p>
-                </div>
-            </div>
-            <div class="footer">
-            <p>&copy;RITHANI.P (25017521)</p>
-        </footer>
-        </div>
-    </body>
-</html>
-style2.css
-.admin {
-    background-image:url(admin\ page.jpeg);
-    background-position: center;
-    background-size: cover;
-    position:relative;
-    height:700px;
-}
-
-.name {
-    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    text-align:center;
-    font-size:50px;
-    position:relative;
-    bottom:55px;
-    letter-spacing:25px;
-}
-
-.side {
-    text-align:end;
-    position:relative;
-    bottom:20px;
-    font-size:larger;
-    word-spacing:15px;
-    font-family:Georgia, 'Times New Roman', Times, serif;
-}
-
-.admingrid {
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(90px,1fr));
-    gap:50px;
-    justify-items: center;
-    padding:20px;
-    margin-top:-50px;
-    position:relative;
-    top:50px;
-}
-
-.adminlist {
-    background-color:bisque;
-    border-radius: 10px;
     text-align: center;
-    padding: 20px;
-    width:100%;
-}
-
-.adminlist img {
-    border-radius: 10px;
-    width:100%;
-    height:350px;
-    object-fit: cover;
-    border-radius: 50%/35%;
-}
-
-.adminlist h1 {
-    font-size:larger;
-    color:black;
-    margin-top: 15px;
-    font-family:Georgia, 'Times New Roman', Times, serif;
-}
-
-.adminlist p {
-    color:black;
-    margin-bottom: 0px;
-    font-size:20px;
-    font-family: fantasy;
-}
-
-.footer {
-    background-color:beige;
-    font-family:'Times New Roman', Times, serif;
-    color:black;
-    position:relative;
-    top:70px;
-    text-align:center;
-    font-size: larger;
-    letter-spacing: 3px;
-
-}
-contact.html
-<html>
-    <head>
-        <title>Restaurant</title>
-        <link rel="stylesheet" href="style3.css">
-    </head>
-    <body>
-       
-       <h1>Contact Us</h1><br>
-                <div class="menu">
-                    
-                <a href="home.html" title="Home">Home</a>
-                 <a href="menu.html" title="Menu">Menu</a>
-                 <a href="admin.html" title="Admin">Admin</a>
-                 <a href="contact.html" title="Contact">Contact</a>
-                 
-            </div>
-            <div class="container">
-                <div class="address">
-                    <h2>Contact Us</h2><br>
-                    Visit us at:<br>
-                    123, Laxmi nagar,Amman nagar,Tirupur.<br>
-                    Phone:8056911014<br>
-                    Email:tasteoftamilnadu@gmail.com
-                </div>
-                 <div class="footer">
-                <footer>&copy; RITHANI.P(25017521)</footer>
-            </div>
-            </div>
-            </body>
-            </html>
-
-
-style3.css
-body{
-     background:url(contact\ page.jpeg) no-repeat center/cover;
-     height: 5px;
-     margin: 0;
-}
-.container{
-    display:flex;
-    flex-wrap: wrap;
-    background-color: peachpuff;
-    width: 100%;  
-    gap: 20px; 
-    align-items: center; 
-
-}
-
-h1{
-    text-align: center;
-    margin-top: 7px;
+    padding: 10px 0;
+    background-color: #222;
     color: white;
-}
-.menu{
-    position: absolute;
-    top: 7%;
-    left: 39%;
-    font-size: 25px;
-    display: flex;
-    gap: 18px;
-    
-}
-a{
-    color: black;
-    text-decoration: none;
-    
-}
-a:hover{
-    color:rgb(255, 0, 17);
-}
-.footer{
-    margin-top: 1275px;
-    position: absolute;
-    left: 0;
-    text-align: center;
+    position: bottom;
+    bottom: 0;
     width: 100%;
-    background-color: peachpuff;
-    font-size: 23px;
-     
 }
-.address{
-    text-align: center;
-    position: absolute;
-    left: 40%;
-    margin-top: 500px;
-    font-size: 20px;
-    width: 300px;     
-    color: white;     
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
 }
+
+@media (max-width: 768px) {
+    header.banner nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    section.intro {
+        margin: 10px;
+    }
+}
+
 
 
 ## OUTPUT:
