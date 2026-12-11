@@ -1,0 +1,107 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #292522;
+  background: #fff8ef;
+}
+.home-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(25, 17, 12, .55), rgba(25, 17, 12, .55)),
+    radial-gradient(circle at 75% 35%, #c8793d, transparent 35%),
+    linear-gradient(135deg, #f2c078, #6b3824);
+  background-size: cover;
+  background-attachment: fixed;
+}
+.banner {
+  background: #211b18;
+  color: white;
+  padding: 22px 12px;
+  text-align: center;
+}
+.banner h1 { margin: 0; font-size: 2.2rem; letter-spacing: 1px; }
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+nav a { color: white; text-decoration: none; font-size: 1.05rem; }
+nav a:hover { color: #ff9b68; }
+.intro {
+  max-width: 850px;
+  margin: 70px auto;
+  padding: 55px 25px;
+  text-align: center;
+  color: white;
+  background: rgba(255,255,255,.88);
+  color: #292522;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.18);
+}
+.intro h2 { font-size: 2rem; margin: 0 0 12px; }
+.intro h1 { font-size: 2.5rem; margin: 0 0 12px; }
+.button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 11px 22px;
+  border-radius: 6px;
+  background: #a94f2c;
+  color: white;
+  text-decoration: none;
+}
+.button:hover { background: #81391f; }
+.content { max-width: 1100px; margin: 35px auto; padding: 0 20px 35px; text-align: center; }
+.content > h2 { font-size: 2rem; color: #9b4829; margin-bottom: 25px; }
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+.item, .member {
+  background: white;
+  border-radius: 12px;
+  padding: 22px 15px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.09);
+}
+.item h3, .member h3 { margin: 8px 0 3px; }
+.item p { color: #a94f2c; font-weight: bold; margin: 3px 0; }
+.food-icon { font-size: 3.4rem; min-height: 85px; }
+.team-members {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+}
+.member { width: 230px; }
+.avatar { font-size: 4rem; }
+.member p { color: #666; margin: 0; }
+.contact {
+  max-width: 850px;
+  margin-top: 65px;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+.contact p { font-size: 1.05rem; overflow-wrap: anywhere; }
+footer {
+  margin-top: 45px;
+  padding: 13px;
+  text-align: center;
+  background: #211b18;
+  color: white;
+}
+footer p { margin: 0; }
+@media (max-width: 600px) {
+  .banner h1 { font-size: 1.7rem; }
+  nav ul { gap: 10px 16px; }
+  .intro { margin: 35px 14px; padding: 35px 18px; }
+  .intro h1 { font-size: 1.8rem; }
+  .intro h2 { font-size: 1.5rem; }
+}
